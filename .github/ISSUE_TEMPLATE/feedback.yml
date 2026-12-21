@@ -1,0 +1,74 @@
+name: 📚 资料反馈 / Material Feedback
+description: 报告资料错误、失效链接，或提出资料需求 / Report errors, broken links, or request study materials.
+title: "[Feedback] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢你帮助改进 CSCA 资料仓库！请尽量填写以下信息，以便我们快速定位和处理问题。
+        Thank you for helping improve the CSCA resource repository! Please provide as much detail as possible so we can locate and fix the issue quickly.
+
+  - type: dropdown
+    id: feedback-type
+    attributes:
+      label: 反馈类型 / Feedback Type
+      description: 请选择最符合的一项。/ Choose the option that best matches your feedback.
+      options:
+        - 资料内容错误或笔误 / Content error or typo
+        - 链接失效或文件无法打开 / Broken link or file cannot open
+        - 缺少资料或新增资料请求 / Missing material or new request
+        - README 排版或多语言问题 / README formatting or translation issue
+        - 其他问题 / Other
+    validations:
+      required: true
+
+  - type: input
+    id: location
+    attributes:
+      label: 相关文件夹或文件 / Related Folder or File
+      description: 请填写文件夹、文件名、链接或 README 中的位置。/ Provide the folder, file name, link, or README section.
+      placeholder: "例如 / e.g. CSCA_Mathematics/README.md 或 CSCA_Math_..._Ch01....pdf"
+    validations:
+      required: false
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述 / Description
+      description: 请说明遇到的问题；如为资料错误，请写明章节、页码或题号。/ Describe the issue. For content errors, include the chapter, page, or question number.
+      placeholder: |
+        中文：我在……文件的……位置发现……问题，实际应为……
+        English: In ..., I found ...; it should be ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果或补充建议 / Expected Result or Suggestion
+      description: 你希望我们如何修正？如果有正确来源或参考链接，也可以贴在这里。/ How should it be fixed? You may include a reliable source or reference link.
+      placeholder: "例如：更新为 2026 年最新考纲；补充第 14 章答案。/ e.g. Update to the 2026 syllabus; add answers for Chapter 14."
+    validations:
+      required: false
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: 复现信息 / Reproduction Details
+      description: 如果是链接或文件打开问题，请填写设备、浏览器、网络环境和报错信息。/ For link or file-opening issues, include your device, browser, network, and error message.
+      placeholder: |
+        设备 / Device: Windows / macOS / Android / iOS
+        浏览器 / Browser: Chrome / Edge / Safari / ...
+        报错信息 / Error message:
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认 / Before Submitting
+      options:
+        - label: 我已搜索现有 Issues，确认没有重复反馈。/ I searched existing Issues and this is not a duplicate.
+          required: true
+        - label: 我没有在内容中填写密码、密钥或个人隐私信息。/ I did not include passwords, secrets, or private personal information.
+          required: true
