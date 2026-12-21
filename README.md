@@ -29,8 +29,8 @@ As our slogan says: To China, To Connect—let’s meet here and link to the wor
 | [CSCA-Mathematics](CSCA-Mathematics/README.md) | 数学考纲、词汇与符号表、15 章知识点 / 练习 / 答案解析<br>Syllabus, glossary, symbols and Ch.1–15 key points, exercises, answers |
 | [CSCA-Physics](CSCA-Physics/README.md) | 物理考纲、词汇表、五大单元 20 章练习题与解析<br>Syllabus, glossary and 20 chapter files across five units |
 | [CSCA-Chemistry](CSCA-Chemistry/README.md) | 化学考纲、核心考点与双语词汇、四大单元题库<br>Syllabus, key topics, and Unit 1–4 question banks |
-| [CSCA-Humanities Chinese](CSCA-Humanities Chinese/README.md) | 文科中文考纲 / Humanities Chinese syllabus |
-| [CSCA-STEM Chinese](CSCA-STEM Chinese/README.md) | 理科中文考纲 / STEM Chinese syllabus |
+| [CSCA-Humanities Chinese](CSCA-Humanities%20Chinese/README.md) | 文科中文考纲 / Humanities Chinese syllabus |
+| [CSCA-STEM Chinese](CSCA-STEM%20Chinese/README.md) | 理科中文考纲 / STEM Chinese syllabus |
 | [Official CSCA Past Papers](Official%20CSCA%20Past%20Papers/README.md) | 2025-10 至 2026-11 共 8 个考次真题，多份附答案与解析<br>Real papers from 8 sittings (Oct 2025 – Nov 2026), several with keys and solutions |
 | [CSCA-Study And Exam Tips](CSCA-Study%20And%20Exam%20Tips/README.md) | 备考方法与 AI 学习流程 / Study methods and AI workflows |
 | [Other CSCA-related documents](Other%20CSCA-related%20documents/README.md) | 306 所要求 CSCA 的高校名单、居家网考手册（中/英）<br>306 universities requiring the CSCA; home-based test handbook (EN/中文) |
