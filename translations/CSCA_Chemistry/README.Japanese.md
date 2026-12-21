@@ -1,0 +1,95 @@
+🌐 [English](../../CSCA_Chemistry/README.md) · [简体中文](README.Chinese.md) · [العربية](README.Arabic.md) · [বাংলা](README.Bengali.md) · [မြန်မာ](README.Burmese.md) · [Français](README.French.md) · [Deutsch](README.German.md) · [हिन्दी](README.Hindi.md) · [Bahasa Indonesia](README.Indonesian.md) · [Italiano](README.Italian.md) · **日本語** · [Қазақша](README.Kazakh.md) · [한국어](README.Korean.md) · [ລາວ](README.Lao.md) · [Bahasa Melayu](README.Malay.md) · [فارسی](README.Persian.md) · [Português (Brasil)](README.Portuguese-Brazil.md) · [Русский](README.Russian.md) · [Español (Latinoamérica)](README.Spanish-LATAM.md) · [ไทย](README.Thai.md) · [Türkçe](README.Turkish.md) · [اردو](README.Urdu.md) · [Oʻzbekcha](README.Uzbek.md) · [Tiếng Việt](README.Vietnamese.md)
+
+# CSCA_Chemistry
+
+中日バイリンガルのCSCA受験教材です。下のファイル名をクリックすると開く／ダウンロードできます。
+
+[← リポジトリのホームへ戻る](../README.Japanese.md) · [📖 詳細ガイド（英語／中国語）](../../CSCA_Chemistry/README.md)
+
+---
+
+## 📂 ファイル — 24
+
+### シラバス (1)
+
+- [CSCA Chemistry Exam Syllabus](../../CSCA_Chemistry/CSCA_Chemistry_Exam_Syllabus.pdf)
+
+### 語彙・記号・用語集 (1)
+
+- [CSCA Chemistry The Key Chemistry Topics And Bilingual Vocabulary](../../CSCA_Chemistry/CSCA_Chemistry_The_Key_Chemistry_Topics_And_Bilingual_Vocabulary.pdf)
+
+### 重要ポイント (2)
+
+- [CSCA Chemistry Key Points Ch01 Hydrogen](../../CSCA_Chemistry/CSCA_Chemistry_Key_Points_Ch01_Hydrogen.pdf)
+- [CSCA Chemistry Key Points Ch02 Carbon And Silicon](../../CSCA_Chemistry/CSCA_Chemistry_Key_Points_Ch02_Carbon_And_Silicon.pdf)
+
+### 演習問題 (2)
+
+- [CSCA Chemistry Exercises Ch01 Hydrogen](../../CSCA_Chemistry/CSCA_Chemistry_Exercises_Ch01_Hydrogen.pdf)
+- [CSCA Chemistry Exercises Ch02 Carbon And Silicon](../../CSCA_Chemistry/CSCA_Chemistry_Exercises_Ch02_Carbon_And_Silicon.pdf)
+
+### 解答と解説 (4)
+
+- [CSCA Chemistry Answers&Analysis Ch01 Hydrogen](../../CSCA_Chemistry/CSCA_Chemistry_Answers%26Analysis_Ch01_Hydrogen.pdf)
+- [CSCA Chemistry U1 Chem Basic Concepts & Calculations Ch03 Solution Concentration And pH Calculation](../../CSCA_Chemistry/CSCA_Chemistry_U1_Chem_Basic_Concepts_%26_Calculations_Ch03_Solution_Concentration_And_pH_Calculation.pdf)
+- [CSCA Chemistry U3 Chemical Theories And Laws Ch04 Theory Of Electrolyte Solutions](../../CSCA_Chemistry/CSCA_Chemistry_U3_Chemical_Theories_And_Laws_Ch04_Theory_Of_Electrolyte_Solutions.pdf)
+- [CSCA Chemistry U4 Chemistry Experiments And Applications Ch04 Analysis Of Industrial Chemical Processes(e.g. Ammonia Synthesis)](../../CSCA_Chemistry/CSCA_Chemistry_U4_Chemistry_Experiments_And_Applications_Ch04_Analysis_Of_Industrial_Chemical_Processes%28e.g._Ammonia_Synthesis%29.pdf)
+
+### その他の教材 (14)
+
+- [CSCA Chemistry U1 Chem Basic Concepts & Calculations Ch01 Substance](../../CSCA_Chemistry/CSCA_Chemistry_U1_Chem_Basic_Concepts_%26_Calculations_Ch01_Substance.pdf)
+- [CSCA Chemistry U1 Chem Basic Concepts & Calculations Ch02 Chemical Language And Equation Writing](../../CSCA_Chemistry/CSCA_Chemistry_U1_Chem_Basic_Concepts_%26_Calculations_Ch02_Chemical_Language_And_Equation_Writing.pdf)
+- [CSCA Chemistry U1 Chem Basic Concepts & Calculations Ch04 Calculations Related To Amount Of Substance](../../CSCA_Chemistry/CSCA_Chemistry_U1_Chem_Basic_Concepts_%26_Calculations_Ch04_Calculations_Related_To_Amount_Of_Substance.pdf)
+- [CSCA Chemistry U1 Chem Basic Concepts & Calculations Ch05 Applications Of The Ideal Gas Law](../../CSCA_Chemistry/CSCA_Chemistry_U1_Chem_Basic_Concepts_%26_Calculations_Ch05_Applications_Of_The_Ideal_Gas_Law.pdf)
+- [CSCA Chemistry U2 Substance Prop & React Ch01 Inorganic Substance Properties(Elements Oxides Acids Bases Salts)](../../CSCA_Chemistry/CSCA_Chemistry_U2_Substance_Prop_%26_React_Ch01_Inorganic_Substance_Properties%28Elements_Oxides_Acids_Bases_Salts%29.pdf)
+- [CSCA Chemistry U2 Substance Prop & React Ch02 Basic Organic Compounds(Hydrocarbons And Their Derivatives)](../../CSCA_Chemistry/CSCA_Chemistry_U2_Substance_Prop_%26_React_Ch02_Basic_Organic_Compounds%28Hydrocarbons_And_Their_Derivatives%29.pdf)
+- [CSCA Chemistry U2 Substance Prop & React Ch03 Judgment Of Oxidation Reduction Reactions](../../CSCA_Chemistry/CSCA_Chemistry_U2_Substance_Prop_%26_React_Ch03_Judgment_Of_Oxidation_Reduction_Reactions.pdf)
+- [CSCA Chemistry U2 Substance Prop & React Ch04 Ionic Reactions And Ion Identification Methods](../../CSCA_Chemistry/CSCA_Chemistry_U2_Substance_Prop_%26_React_Ch04_Ionic_Reactions_And_Ion_Identification_Methods.pdf)
+- [CSCA Chemistry U3 Chemical Theories And Laws Ch01 Atomic Structure And Periodic Law Of Elements](../../CSCA_Chemistry/CSCA_Chemistry_U3_Chemical_Theories_And_Laws_Ch01_Atomic_Structure_And_Periodic_Law_Of_Elements.pdf)
+- [CSCA Chemistry U3 Chemical Theories And Laws Ch02 Chemical Bonds And Intermolecular Forces](../../CSCA_Chemistry/CSCA_Chemistry_U3_Chemical_Theories_And_Laws_Ch02_Chemical_Bonds_And_Intermolecular_Forces.pdf)
+- [CSCA Chemistry U3 Chemical Theories And Laws Ch03 Chemical Reaction Rates And Chemical Equilibrium](../../CSCA_Chemistry/CSCA_Chemistry_U3_Chemical_Theories_And_Laws_Ch03_Chemical_Reaction_Rates_And_Chemical_Equilibrium.pdf)
+- [CSCA Chemistry U4 Chemistry Experiments And Applications Ch01 Laboratory Safety And Instrument Operation](../../CSCA_Chemistry/CSCA_Chemistry_U4_Chemistry_Experiments_And_Applications_Ch01_Laboratory_Safety_And_Instrument_Operation.pdf)
+- [CSCA Chemistry U4 Chemistry Experiments And Applications Ch02 Preparation And Identification Of Common Gases](../../CSCA_Chemistry/CSCA_Chemistry_U4_Chemistry_Experiments_And_Applications_Ch02_Preparation_And_Identification_Of_Common_Gases.pdf)
+- [CSCA Chemistry U4 Chemistry Experiments And Applications Ch03 Methods Of Substance Separation And Purification](../../CSCA_Chemistry/CSCA_Chemistry_U4_Chemistry_Experiments_And_Applications_Ch03_Methods_Of_Substance_Separation_And_Purification.pdf)
+
+---
+
+## 🧭 ファイルの使い方
+
+1. まずシラバスで出題範囲と問題形式を確認します。
+2. 重要ポイントとバイリンガル語彙を学び、演習に取り組みます。
+3. 解答・解説を確認し、間違いをテーマ別に復習します。
+4. 最後に時間を計って過去問を解き、苦手な章に戻ります。
+
+## 📌
+
+- 個人学習のみ。商用利用は固く禁じます。
+- シラバス・日程・方針は変更される場合があります。最新の公式告知を確認してください。
+- ダウンロードデータベースと一致するよう、ファイル名は原文のまま保持しています。
+
+---
+
+## 📥 その他のCSCA教材
+
+すべての教材は中国語で提供され、中日バイリンガル対応で、CSCAの数学・物理・化学・人文中国語・理系中国語の全章をカバーします。個人学習のみ。商用利用は固く禁じます。
+
+**ダウンロード先**
+
+- 🔹 ウェブサイト: https://www.sicyes.com/cscadatabase
+- 🔹 無料オンラインテスト: https://www.csca.school/
+- 🔹 Facebookグループ: https://www.facebook.com/groups/csca.cn
+- 🔹 GitHubリポジトリ: https://github.com/sicyes-studyinchina/csca.school
+
+⚠️ 個人学習のみ無料。商用利用は固く禁じます。
+
+---
+
+💬 **コミュニティに参加**
+
+📱 Telegram
+- チャンネル: https://t.me/csca_school
+- グループ: https://t.me/csca_school_chat
+
+💬 WhatsApp
+- チャンネル: https://whatsapp.com/channel/0029Vb6pTPBHLHQU3kW12k3L
+- グループ: https://chat.whatsapp.com/GFXWYz6mjanK4hafzrEKVc?mode=gi_t
