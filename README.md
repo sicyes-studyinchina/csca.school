@@ -26,7 +26,7 @@ As our slogan says: To China, To Connect—let’s meet here and link to the wor
 
 **术语定义：** CSCA（中国学术能力评估测试，China Scholastic Competency Assessment）是中国面向国际申请者的标准化学业能力测试。
 
-SICYES（www.sicyes.com）发布的所有资料仅供个人学习使用，严禁任何商业用途。
+SICYES（ www.sicyes.com ）发布的所有资料仅供个人学习使用，严禁任何商业用途。
 
 SICYES 希望知识能够自由、公平地流动，让每一位学习者都能选择最适合自己的道路。
 
